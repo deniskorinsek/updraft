@@ -1,8 +1,8 @@
 /* UPDRAFT site copy — EN and SL. Generated from the page sources; edit both languages together. */
 window.UPDRAFT_STRINGS = {
  "en": {
-  "meta.title": "UPDRAFT: Blow & Breathe to Fly – a breath game for Android",
-  "meta.description": "A relaxing flying game you play with your breath: blow into your phone's microphone to lift a feather, a bubble or a snowflake, tilt to steer and climb an endless sky.",
+  "meta.title": "UPDRAFT: Blow & Play Mic Game – a blow game for Android",
+  "meta.description": "A relaxing blow game, a flying game you play with your breath: blow into your phone's microphone to lift a feather, a bubble or a snowflake, tilt to steer and climb an endless sky.",
   "hero.blow": "Blow!",
   "hero.micOn": "Blow into your microphone",
   "hero.micCalib": "Listening… stay quiet for a second",
@@ -168,8 +168,8 @@ window.UPDRAFT_STRINGS = {
   "hero.close": "Close"
  },
  "sl": {
-  "meta.title": "UPDRAFT: Pihni in poleti – igra z dihom za Android",
-  "meta.description": "Sproščujoča igra letenja, ki jo igraš z dihom: pihni v mikrofon telefona, dvigni pero, mehurček ali snežinko, nagibaj telefon in se vzpenjaj v neskončno nebo.",
+  "meta.title": "UPDRAFT: Pihni, igraj, poleti – igra pihanja za Android",
+  "meta.description": "Sproščujoča igra pihanja in letenja, ki jo igraš z dihom: pihni v mikrofon telefona, dvigni pero, mehurček ali snežinko, nagibaj telefon in se vzpenjaj v neskončno nebo.",
   "nav.how": "Kako deluje",
   "nav.flyers": "Letalci",
   "nav.worlds": "Svetovi",
