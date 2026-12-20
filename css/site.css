@@ -341,7 +341,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
    flyers
    -------------------------------------------------------------------------- */
 .s-flyers { background: linear-gradient(180deg, #EFD2AC 0%, #E7C7A4 100%); }
-.flyers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 48px; perspective: 1400px; }
+.flyers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; margin-top: 48px; perspective: 1400px; }
 .flyer { --sky-a: var(--dusk-1); --sky-b: var(--dusk-3); --sky-c: var(--dusk-5); position: relative; border-radius: 28px; overflow: hidden; color: var(--cream); min-height: 560px; display: grid; grid-template-rows: 1fr auto;
   background: linear-gradient(180deg, var(--sky-a), var(--sky-b) 55%, var(--sky-c)); box-shadow: var(--shadow-card); border: 1px solid rgba(255, 248, 238, .25); transform-style: preserve-3d; transition: transform .5s var(--ease), box-shadow .5s var(--ease); will-change: transform; }
 .flyer:hover { box-shadow: 0 30px 60px rgba(40, 30, 40, .3); }
@@ -358,8 +358,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .flyer:hover .flyer-art .fx-spin { animation-duration: 16s; }
 .flyer-art .fx-bob { animation: bob 5s ease-in-out infinite; }
 .flyer-art .fx-float { animation: floaty 6s ease-in-out infinite; }
+.flyer-art .fx-glide { animation: glide 5.5s ease-in-out infinite; }
 @keyframes spin { to { transform: translateZ(40px) rotate(360deg); } }
 @keyframes bob { 0%, 100% { transform: translateZ(40px) translateY(0) scale(1, 1); } 50% { transform: translateZ(40px) translateY(-10px) scale(1.03, .97); } }
+@keyframes glide { 0%, 100% { transform: translateZ(40px) translateY(0) rotate(-1.5deg); } 50% { transform: translateZ(40px) translateY(-12px) rotate(1.5deg); } }
 @keyframes floaty { 0%, 100% { transform: translateZ(40px) rotate(-6deg) translateY(0); } 50% { transform: translateZ(40px) rotate(4deg) translateY(-12px); } }
 .flyer-body { position: relative; padding: 18px 26px 28px; background: linear-gradient(180deg, rgba(22, 18, 14, 0), rgba(22, 18, 14, .36) 30%, rgba(22, 18, 14, .5)); display: grid; gap: 10px; }
 .flyer-body h3 { font-size: 36px; }
@@ -368,13 +370,14 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .flyer-stats { display: flex; gap: 14px; margin-top: 6px; flex-wrap: wrap; }
 .flyer-stats li { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 247, 234, .72); }
 .flyer-stats .icon { width: 16px; height: 16px; color: var(--gold); }
-.flyer-skins { display: flex; gap: 8px; margin-top: 10px; }
+.flyer-skins { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .flyer-skins li { width: 44px; height: 44px; border-radius: 12px; background: rgba(255, 248, 238, .12); border: 1px solid rgba(255, 248, 238, .2); display: flex; align-items: center; justify-content: center; padding: 6px; transition: transform .3s var(--ease), background-color .3s; }
 .flyer-skins li:hover { transform: translateY(-3px); background: rgba(255, 248, 238, .22); }
 .flyer-skins img { width: 100%; height: 100%; object-fit: contain; }
 .flyer.is-feather { --sky-a: #4A5674; --sky-b: #A79EA6; --sky-c: #F8D9A6; }
 .flyer.is-bubble { --sky-a: #8FD2EC; --sky-b: #BFE6F2; --sky-c: #F6D9A6; }
 .flyer.is-snowflake { --sky-a: #0A1330; --sky-b: #142250; --sky-c: #2C4377; }
+.flyer.is-paperplane { --sky-a: #7C7FB8; --sky-b: #B59BC4; --sky-c: #F7C99A; }
 .flyers-note { margin-top: 26px; color: var(--fg-2); font-size: 15px; display: flex; gap: 10px; align-items: center; }
 .flyers-note .icon { width: 20px; height: 20px; color: var(--gold-deep); }
 @media (max-width: 960px) { .flyers { grid-template-columns: 1fr; max-width: 520px; margin-inline: auto; } .flyer { min-height: 520px; } }

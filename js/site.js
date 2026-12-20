@@ -800,9 +800,9 @@
     var section = $('#worlds'), list = $('#journey-list'), layers = [$('#journey-a'), $('#journey-b')], altEl = $('#journey-alt');
     var worldEl = $('#journey-world'), biomeEl = $('#journey-biome'), kEl = $('#journey-k'), tabs = $$('.wtab', section);
     var world = 'feather', items = [], idx = -1, active = 0, trackTop = 0, trackH = 0, lastAlt = '', swapId = 0;
-    var WORLD_KEY = { feather: 'worlds.tab.feather', bubble: 'worlds.tab.bubble', winter: 'worlds.tab.winter' };
+    var WORLD_KEY = { feather: 'worlds.tab.feather', bubble: 'worlds.tab.bubble', winter: 'worlds.tab.winter', paper: 'worlds.tab.paper' };
     var jClouds = $$('.journey-clouds img', section).map(function (im) { return { el: im, k: parseFloat(im.getAttribute('data-jk')) || 0.5, y0: parseFloat(im.getAttribute('data-jy')) || 0, h: 80, tr: '' }; });
-    var K_KEY = { feather: 'worlds.k.feather', bubble: 'worlds.k.bubble', winter: 'worlds.k.winter' };
+    var K_KEY = { feather: 'worlds.k.feather', bubble: 'worlds.k.bubble', winter: 'worlds.k.winter', paper: 'worlds.k.paper' };
 
     function name(b) { return (lang === 'sl' && b.name_sl) ? b.name_sl : b.name; }
     function stageName(i) { return (i + 1) + ' · ' + name(items[i]); }   /* every biome is a numbered stage, as in the game (DEC-168) */
